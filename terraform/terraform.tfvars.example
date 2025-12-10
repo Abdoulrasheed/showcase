@@ -1,0 +1,20 @@
+# =============================================================================
+# Terraform Variables - COPY THIS TO terraform.tfvars AND FILL IN VALUES
+# =============================================================================
+
+aws_region    = "us-east-1"
+environment   = "production"
+app_name      = "techsupport-ai"
+
+# Your custom domain (optional) - leave empty if not using
+domain_name   = ""
+
+# AWS Credentials for Bedrock access (from your .env)
+aws_access_key_id     = "YOUR_AWS_ACCESS_KEY_ID"
+aws_secret_access_key = "YOUR_AWS_SECRET_ACCESS_KEY"
+
+# MCP Server
+mcp_server_url = "https://vipfapwm3x.us-east-1.awsapprunner.com/mcp"
+
+# Bedrock Model
+bedrock_model_id = "anthropic.claude-3-haiku-20240307-v1:0"

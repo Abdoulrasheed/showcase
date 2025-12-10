@@ -1,0 +1,1 @@
+https://vipfapwm3x.us-east-1.awsapprunner.com/mcp
